@@ -1,0 +1,72 @@
+!<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Kontakt — AtrakcjeImprezy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><span class="logo-mark">🎉</span><span class="logo-text">AtrakcjeImprezy</span></a>
+      <button class="nav-toggle" aria-label="Otwórz menu">☰</button>
+      <nav class="main-nav">
+        <a href="index.html">O firmie</a>
+        <a href="oferta.html">Oferta</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="kontakt.html" class="active">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <h1>Kontakt</h1>
+    <p>Masz pytania? Wypełnij formularz — oddzwonimy lub odpowiemy mailowo.</p>
+
+    <form class="contact-form" onsubmit="event.preventDefault(); alert('Formularz demo — dane nie są wysyłane.');">
+      <label>
+        Imię i nazwisko
+        <input type="text" name="name" required placeholder="Jan Kowalski">
+      </label>
+
+      <label>
+        E-mail
+        <input type="email" name="email" required placeholder="adres@domena.pl">
+      </label>
+
+      <label>
+        Telefon
+        <input type="tel" name="phone" placeholder="+48 123 456 789">
+      </label>
+
+      <label>
+        Wiadomość
+        <textarea name="message" rows="5" required placeholder="Napisz czego potrzebujesz..."></textarea>
+      </label>
+
+      <button class="btn" type="submit">Wyślij zapytanie</button>
+    </form>
+
+    <section class="contact-info">
+      <h2>Dane firmy</h2>
+      <p>Telefon: +48 600 700 800</p>
+      <p>E-mail: biuro@atrakcjeimprezy.pl</p>
+      <p>Obsługujemy imprezy w całej Polsce.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 AtrakcjeImprezy</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('.nav-toggle').addEventListener('click', () => {
+      document.querySelector('.main-nav').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Portfolio — AtrakcjeImprezy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><span class="logo-mark">🎉</span><span class="logo-text">AtrakcjeImprezy</span></a>
+      <button class="nav-toggle" aria-label="Otwórz menu">☰</button>
+      <nav class="main-nav">
+        <a href="index.html">O firmie</a>
+        <a href="oferta.html">Oferta</a>
+        <a href="portfolio.html" class="active">Portfolio</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <h1>Portfolio — wybrane realizacje</h1>
+
+    <section class="portfolio-grid">
+      <!-- miniatury z opisami; obrazy z Picsum (placeholder) -->
+      <figure class="thumb">
+        <img src="zdj1.jpg" alt="Dmuchany zamek">
+        <figcaption>Dmuchany zamek — wesele 2024</figcaption>
+      </figure>
+
+      <figure class="thumb">
+        <img src="zdj1.jpg" alt="Zjeżdżalnia">
+        <figcaption>Zjeżdżalnia — piknik firmowy</figcaption>
+      </figure>
+
+      <figure class="thumb">
+        <img src="zdj2.jpg" alt="Mechaniczny byk">
+        <figcaption>Mechaniczny byk — 18-stka</figcaption>
+      </figure>
+
+      <figure class="thumb">
+        <img src="zdj3.jpg" alt="Strzelnica ASG">
+        <figcaption>Strzelnica ASG — event plenerowy</figcaption>
+      </figure>
+
+      <figure class="thumb">
+        <img src="zdj4.jpg" alt="Fotobudka">
+        <figcaption>Fotobudka — pamiątki z imprezy</figcaption>
+      </figure>
+
+      <figure class="thumb">
+        <img src="zdj5.png" alt="Animacje dla dzieci">
+        <figcaption>Animacje dla dzieci — festyn</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 AtrakcjeImprezy</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('.nav-toggle').addEventListener('click', () => {
+      document.querySelector('.main-nav').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

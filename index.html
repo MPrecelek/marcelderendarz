@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Atrakcje Imprezowe — O firmie</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">🎉</span>
+        <span class="logo-text">AtrakcjeImprezy</span>
+      </a>
+      <button class="nav-toggle" aria-label="Otwórz menu">☰</button>
+      <nav class="main-nav">
+        <a href="index.html">O firmie</a>
+        <a href="oferta.html">Oferta</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="hero">
+      <h1>Atrakcje na Twój event — wesela, 18-stki, pikniki</h1>
+      <p>Oferujemy dmuchane zamki, zjeżdżalnie, mechanicznego byka, strzelnice ASG, fotobudkę i więcej. Bezpieczeństwo i dobra zabawa to nasze priorytety!</p>
+      <a class="btn" href="oferta.html">Zobacz ofertę</a>
+    </section>
+
+    <section class="about-grid">
+      <article>
+        <h2>Doświadczenie</h2>
+        <p>Lat praktyki w obsłudze imprez plenerowych i zamkniętych. Profesjonalny montaż i serwis.</p>
+      </article>
+      <article>
+        <h2>Bezpieczeństwo</h2>
+        <p>Sprzęt atestowany, instruktorzy na miejscu, ubezpieczenie OC.</p>
+      </article>
+      <article>
+        <h2>Elastyczność</h2>
+        <p>Dopasujemy ofertę do budżetu i wieku uczestników imprezy.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 AtrakcjeImprezy • Projekt: Marcel Derendarz</p>
+      <nav class="footer-nav">
+        <a href="kontakt.html">Kontakt</a>
+        <a href="portfolio.html">Portfolio</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.querySelector('.nav-toggle');
+    const nav = document.querySelector('.main-nav');
+    btn.addEventListener('click', () => {
+      nav.classList.toggle('open');
+    });
+  </script>
+</body>
+</html>

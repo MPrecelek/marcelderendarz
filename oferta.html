@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Oferta — AtrakcjeImprezy</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html"><span class="logo-mark">🎉</span><span class="logo-text">AtrakcjeImprezy</span></a>
+      <button class="nav-toggle" aria-label="Otwórz menu">☰</button>
+      <nav class="main-nav">
+        <a href="index.html">O firmie</a>
+        <a href="oferta.html" class="active">Oferta</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="kontakt.html">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <h1>Nasza oferta</h1>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Dmuchane zamki</h3>
+        <p>Różne rozmiary dla dzieci i dorosłych. Szybki montaż i bezpieczne materace.</p>
+      </div>
+      <div class="card">
+        <h3>Zjeżdżalnie</h3>
+        <p>Kolorowe, efektowne zjeżdżalnie — idealne na eventy rodzinne.</p>
+      </div>
+      <div class="card">
+        <h3>Mechaniczny byk</h3>
+        <p>Test równowagi i emocji! Monitorowany przez operatora, regulowana trudność.</p>
+      </div>
+      <div class="card">
+        <h3>Strzelnica ASG</h3>
+        <p>Bezpieczna strzelnica z atrapami i instrukcją, super atrakcja dla młodzieży.</p>
+      </div>
+      <div class="card">
+        <h3>Fotobudka</h3>
+        <p>Natychmiastowe wydruki i cyfrowe kopie zdjęć — pamiątka dla gości.</p>
+      </div>
+      <div class="card">
+        <h3>Inne atrakcje</h3>
+        <p>Konkursy, animacje, obsługa muzyczna — zapytaj o ofertę pakietową.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© 2025 AtrakcjeImprezy • Wszystkie prawa zastrzeżone</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelector('.nav-toggle').addEventListener('click', () => {
+      document.querySelector('.main-nav').classList.toggle('open');
+    });
+  </script>
+</body>
+</html>
